@@ -1,0 +1,8 @@
+node_modules
+dist
+.DS_Store
+*.local
+
+# Snapshot local con nombres y commits de tus proyectos.
+public/projects.json
+src/data/projects-snapshot.json

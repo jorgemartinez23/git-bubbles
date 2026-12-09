@@ -1,0 +1,145 @@
+{
+  "source": {
+    "type": "dropdown",
+    "text": "Fuente de datos",
+    "help": "Proyectos locales, perfil de GitHub o un repositorio concreto.",
+    "value": 0,
+    "items": [
+      "Mis proyectos locales",
+      "Perfil de GitHub",
+      "Repositorio de GitHub"
+    ]
+  },
+  "profileUser": {
+    "type": "textbox",
+    "text": "Usuario de GitHub",
+    "help": "Solo para la fuente Perfil de GitHub.",
+    "value": "jorgemartinez23"
+  },
+  "repo": {
+    "type": "textbox",
+    "text": "Repositorio",
+    "help": "Solo para la fuente Repositorio de GitHub. Formato usuario/proyecto o URL completa.",
+    "value": "jorgemartinez23/jorgemartinez23"
+  },
+  "token": {
+    "type": "textbox",
+    "text": "Token de GitHub",
+    "help": "Necesario para repositorios privados. Debe tener el permiso repo. También amplía la cuota de la API.",
+    "value": ""
+  },
+  "persistToken": {
+    "type": "checkbox",
+    "text": "Guardar el token en este equipo",
+    "help": "Si se desactiva, el token solo vive en memoria y hay que pegarlo al reiniciar.",
+    "value": true
+  },
+  "customRepos": {
+    "type": "textbox",
+    "text": "Proyectos añadidos",
+    "help": "Lista separada por comas de usuario/repositorio. Déjalo vacío para conservar la lista del panel de Ajustes.",
+    "value": ""
+  },
+  "includeForks": {
+    "type": "checkbox",
+    "text": "Incluir forks",
+    "help": "En el perfil se excluyen por defecto, igual que los repositorios archivados.",
+    "value": false
+  },
+  "maxRepos": {
+    "type": "slider",
+    "text": "Máximo de proyectos del perfil",
+    "help": "Límite total de repositorios que se muestran en el perfil.",
+    "min": 1,
+    "max": 60,
+    "step": 1,
+    "value": 40
+  },
+  "perStar": {
+    "type": "slider",
+    "text": "Proyectos por estrella",
+    "help": "Al superar este número se crea otra estrella separada.",
+    "min": 5,
+    "max": 30,
+    "step": 1,
+    "value": 20
+  },
+  "branches": {
+    "type": "slider",
+    "text": "Máximo de proyectos o ramas",
+    "help": "En modo local limita los proyectos; en modo repositorio, las ramas.",
+    "min": 1,
+    "max": 12,
+    "step": 1,
+    "value": 12
+  },
+  "commits": {
+    "type": "slider",
+    "text": "Commits por proyecto o rama",
+    "help": "Más commits significan más burbujas y algo más de trabajo para la GPU.",
+    "min": 1,
+    "max": 40,
+    "step": 1,
+    "value": 14
+  },
+  "refresh": {
+    "type": "slider",
+    "text": "Refresco en minutos",
+    "help": "Con token, 10 minutos es un buen equilibrio. Sin token, no bajes demasiado.",
+    "min": 1,
+    "max": 120,
+    "step": 1,
+    "value": 10
+  },
+  "renderScale": {
+    "type": "slider",
+    "text": "Resolución de render",
+    "help": "Mínimo de píxeles por píxel CSS. 2 es nítido; 3 es máxima calidad y consume más GPU.",
+    "min": 1,
+    "max": 3,
+    "step": 0.25,
+    "value": 2
+  },
+  "adaptiveQuality": {
+    "type": "checkbox",
+    "text": "Calidad adaptativa",
+    "help": "Baja la resolución interna si los fotogramas caen de forma sostenida y la recupera cuando hay margen.",
+    "value": true
+  },
+  "showHud": {
+    "type": "checkbox",
+    "text": "Mostrar HUD",
+    "help": "Nombre del perfil, número de proyectos y estado de la última actualización.",
+    "value": true
+  },
+  "showLegend": {
+    "type": "checkbox",
+    "text": "Mostrar leyenda",
+    "help": "Lista de proyectos y estrellas de la esquina inferior derecha.",
+    "value": true
+  },
+  "showLabels": {
+    "type": "checkbox",
+    "text": "Mostrar etiquetas",
+    "help": "Nombres dibujados sobre las burbujas de proyecto y rama.",
+    "value": true
+  },
+  "speed": {
+    "type": "slider",
+    "text": "Velocidad",
+    "help": "Intensidad de la deriva y del pulso de las burbujas.",
+    "min": 0.25,
+    "max": 2,
+    "step": 0.05,
+    "value": 1
+  },
+  "glow": {
+    "type": "slider",
+    "text": "Brillo",
+    "help": "Intensidad del halo luminoso.",
+    "min": 0.4,
+    "max": 2,
+    "step": 0.05,
+    "value": 1
+  }
+}

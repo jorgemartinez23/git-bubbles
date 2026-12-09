@@ -1,0 +1,23 @@
+{
+  "AppVersion": "2.0.0.0",
+  "Title": "Git Bubbles",
+  "Thumbnail": "thumbnail.jpg",
+  "Preview": null,
+  "Desc": "Tus proyectos de GitHub convertidos en un cielo de burbujas luminosas. Muestra tus carpetas locales, tu perfil con repositorios públicos y privados, o un repositorio concreto. Puedes añadir proyectos sueltos, ocultar el HUD y la leyenda, gestionar el token y dejar que la calidad se adapte al rendimiento del equipo. Cada proyecto tiene su color y cada commit es una burbuja que late.",
+  "Author": "Git Bubbles",
+  "License": "MIT",
+  "Contact": "",
+  "Type": 1,
+  "FileName": "index.html",
+  "Arguments": "",
+  "IsAbsolutePath": false,
+  "Id": null,
+  "Tags": [
+    "github",
+    "git",
+    "interactive",
+    "canvas",
+    "space"
+  ],
+  "Version": 1
+}
